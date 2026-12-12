@@ -1,0 +1,24 @@
+{
+  "id": "thewisewolfholo.claude-editorial",
+  "name": "Claude Editorial",
+  "version": "2.0.0",
+  "author": "Holo",
+  "description": "Warm paper and charcoal tones with terracotta accents. Choose a floating page or a docked workspace.",
+  "repository": "https://github.com/TheWiseWolfHolo/typora-themes",
+  "tags": [
+    "Theme"
+  ],
+  "keywords": [
+    "serif",
+    "editorial",
+    "writing",
+    "CJK",
+    "light",
+    "dark"
+  ],
+  "contributes": {
+    "themes": [
+      "themes/claude-editorial"
+    ]
+  }
+}

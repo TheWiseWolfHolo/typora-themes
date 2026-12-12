@@ -1,0 +1,103 @@
+/* Claude Editorial for Typora 2.0: Decoration Layer
+ * Layout metrics, fonts, chrome, and syntax live in theme.toml.
+ * Rules here handle pure visual polish without altering block heights.
+ */
+
+:is(.ty-document, .typora-export-content) {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Balanced display headings */
+:is(.ty-document, .typora-export-content) :is(.md-h1, .md-h2, .md-h3) {
+  text-wrap: balance;
+}
+
+/* Quiet ink links with crisp terracotta illumination on hover */
+:is(.ty-document, .typora-export-content) a {
+  text-decoration-color: var(--theme-link-underline);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 140ms cubic-bezier(0.2, 0, 0, 1),
+              text-decoration-color 140ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+:is(.ty-document, .typora-export-content) a:hover {
+  color: var(--theme-accent-text);
+  text-decoration-color: var(--theme-accent-text);
+}
+
+:is(.ty-document, .typora-export-content) a.md-toc-inner {
+  font-family: var(--theme-sans-font);
+  text-decoration: none;
+  color: var(--color-muted);
+}
+
+:is(.ty-document, .typora-export-content) a.md-toc-inner:hover {
+  color: var(--theme-accent-text);
+}
+
+/* Editorial Sans + tabular numerals for tables (never Serif for tabular data) */
+:is(.ty-document, .typora-export-content) .md-table table {
+  font-family: var(--theme-sans-font);
+  font-variant-numeric: tabular-nums;
+}
+
+:is(.ty-document, .typora-export-content) .md-table .md-table-grid th {
+  font-family: var(--theme-sans-font);
+  font-weight: 600;
+  border-bottom-color: var(--theme-table-head-border);
+}
+
+:is(.ty-document, .typora-export-content) .md-table tbody tr:hover td {
+  background-color: var(--theme-table-row-hover);
+}
+
+/* Keyboard keycaps */
+:is(.ty-document, .typora-export-content) kbd {
+  font-family: var(--font-mono);
+  font-size: 0.8em;
+  color: var(--color-text);
+  background-color: var(--theme-kbd-bg);
+  border: 1px solid var(--theme-kbd-border);
+  box-shadow: inset 0 -1px 0 var(--theme-kbd-border);
+  border-radius: 5px;
+  padding: 0.08em 0.42em;
+}
+
+/* GitHub Alerts: crisp 1px outer frame + quiet radius */
+:is(.ty-document, .typora-export-content) .md-alert {
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px var(--theme-border);
+}
+
+/* Front matter card */
+:is(.ty-document, .typora-export-content) .md-meta-block {
+  background-color: var(--theme-meta-bg);
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px var(--theme-border);
+  color: var(--theme-subtle-ink);
+}
+
+/* Completed task list items gently recede */
+:is(.ty-document, .typora-export-content) .md-task-list-item > .md-task-list-control:checked + .md-block > .ty-inlines,
+:is(.ty-document, .typora-export-content) .md-task-list-item > .md-task-list-control:checked + .ty-virtual-run > .md-block:first-child > .ty-inlines {
+  color: var(--theme-subtle-ink);
+}
+
+/* Subtle editorial image rounding */
+:is(.ty-document, .typora-export-content) .md-image img {
+  border-radius: 6px;
+}
+
+/* Highlight mark soft corners */
+:is(.ty-document, .typora-export-content) mark {
+  border-radius: 3px;
+  padding: 0.04em 0.2em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(.ty-document, .typora-export-content) a {
+    transition: none;
+  }
+}

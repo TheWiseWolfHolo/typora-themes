@@ -1,0 +1,22 @@
+# Theme sources only
+fonts/
+claude_fonts/
+*.otf
+*.ttf
+*.woff
+*.woff2
+*.ttc
+*.eot
+*.key
+*.pem
+.env
+.env.*
+settings.toml
+settings.user.toml
+profile.data
+license-*.json
+backups/
+.tmp/
+.DS_Store
+Thumbs.db
+desktop.ini

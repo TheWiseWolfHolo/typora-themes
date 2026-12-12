@@ -1,0 +1,155 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Claude Editorial Light",
+  "type": "light",
+  "colors": {
+    "editor.background": "#f4f2ea",
+    "editor.foreground": "#1f1e1d",
+    "editorLineNumber.foreground": "#9c988e",
+    "editor.selectionBackground": "#d977573d"
+  },
+  "tokenColors": [
+    {
+      "name": "Comments",
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#7a7870",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Keywords & Storage",
+      "scope": [
+        "keyword",
+        "storage.type",
+        "storage.modifier",
+        "keyword.control",
+        "keyword.operator.new",
+        "keyword.operator.expression",
+        "support.function.builtin"
+      ],
+      "settings": {
+        "foreground": "#8c3f78"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": [
+        "string",
+        "string.quoted",
+        "string.template",
+        "punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "#2f6f4e"
+      }
+    },
+    {
+      "name": "String Escapes & Regex",
+      "scope": [
+        "constant.character.escape",
+        "string.regexp"
+      ],
+      "settings": {
+        "foreground": "#0e6b74"
+      }
+    },
+    {
+      "name": "Numbers & Constants",
+      "scope": [
+        "constant.numeric",
+        "constant.language",
+        "constant.other",
+        "support.constant"
+      ],
+      "settings": {
+        "foreground": "#0e6b74"
+      }
+    },
+    {
+      "name": "Functions & Definitions",
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "meta.function-call.generic",
+        "variable.function"
+      ],
+      "settings": {
+        "foreground": "#24598f"
+      }
+    },
+    {
+      "name": "Types, Classes & Parameters",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "entity.name.struct",
+        "entity.name.enum",
+        "entity.other.inherited-class",
+        "support.type",
+        "support.class",
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "#9a5b13"
+      }
+    },
+    {
+      "name": "Tags, Attributes, Properties & Keys",
+      "scope": [
+        "entity.name.tag",
+        "entity.other.attribute-name",
+        "support.type.property-name",
+        "meta.object-literal.key",
+        "variable.other.property",
+        "variable.other.object.property",
+        "markup.underline.link"
+      ],
+      "settings": {
+        "foreground": "#b5472a"
+      }
+    },
+    {
+      "name": "Operators, Variables & Punctuation",
+      "scope": [
+        "variable",
+        "keyword.operator",
+        "punctuation",
+        "meta.brace"
+      ],
+      "settings": {
+        "foreground": "#1f1e1d"
+      }
+    },
+    {
+      "name": "Diff Inserted",
+      "scope": [
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "#2e7d52"
+      }
+    },
+    {
+      "name": "Diff Deleted",
+      "scope": [
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "#b84233"
+      }
+    },
+    {
+      "name": "Diff Changed",
+      "scope": [
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "#9c620e"
+      }
+    }
+  ]
+}

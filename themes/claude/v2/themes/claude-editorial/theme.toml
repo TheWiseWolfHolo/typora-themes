@@ -1,0 +1,311 @@
+#:schema https://docs.typora.io/schema/theme-1.json
+# Claude Editorial for Typora 2.0
+name = "Claude Editorial"
+color-scheme = "auto"
+author = "Holo"
+version = "2.0.0"
+description = "Warm paper and charcoal tones, serif headings and terracotta accents. Switch between a floating page and a docked workspace."
+css = "theme.css"
+
+[vars]
+body-font = '"Anthropic Serif Text", Georgia, "Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun", serif'
+heading-font = '"Anthropic Serif Display", Georgia, "Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun", serif'
+mono-font = '"Anthropic Mono", ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace'
+sans-font = '"Anthropic Sans Text", system-ui, "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI", sans-serif'
+font-size = "16.5px"
+font-weight = 400
+line-height = 1.74
+letter-spacing = "-0.004em"
+content-width = "760px"
+paragraph-spacing = "0.9em"
+text-align = "left"
+
+# Warm Parchment Light
+[vars.light]
+bg = "#faf9f5"
+text = "#141413"
+heading = "#141413"
+muted = "#5f5e5a"
+accent = "#d97757"
+link = "#141413"
+syntax-marker = "#9a978e"
+surface = "#f3f1ea"
+surface-hover = "#ebe8de"
+code-bg = "#f4f2ea"
+inline-code-bg = "rgba(61, 61, 58, 0.06)"
+border = "#dedbd2"
+highlight = "rgba(217, 119, 87, 0.22)"
+selection = "rgba(217, 119, 87, 0.24)"
+block-selection = "rgba(217, 119, 87, 0.14)"
+caret = "#d97757"
+del = "#787670"
+placeholder = "#9a978e"
+alert-note = "#327da8"
+alert-tip = "#2e7d52"
+alert-important = "#7a5ca8"
+alert-warning = "#b07419"
+alert-caution = "#b84233"
+accent-text = "#b55636"
+accent-soft = "#f2ddd5"
+link-underline = "rgba(20, 20, 19, 0.28)"
+code-ink = "#9e3d24"
+code-border = "rgba(31, 30, 29, 0.12)"
+quote-bar = "#d8d4ca"
+quote-text = "#4a4945"
+strong-ink = "#141413"
+table-header-bg = "#f3f1ea"
+table-head-border = "rgba(31, 30, 29, 0.26)"
+table-row-hover = "rgba(20, 20, 19, 0.04)"
+kbd-bg = "#f0eee6"
+kbd-border = "#d8d4ca"
+subtle-ink = "#787670"
+meta-bg = "#f4f2ea"
+
+# Warm Charcoal Dark
+[vars.dark]
+bg = "#262624"
+text = "#faf9f5"
+heading = "#faf9f5"
+muted = "#c2c0b6"
+accent = "#d97757"
+link = "#faf9f5"
+syntax-marker = "#78766e"
+surface = "#30302e"
+surface-hover = "#383835"
+code-bg = "#2c2c2a"
+inline-code-bg = "rgba(250, 249, 245, 0.075)"
+border = "#3e3d39"
+highlight = "rgba(217, 119, 87, 0.28)"
+selection = "rgba(217, 119, 87, 0.34)"
+block-selection = "rgba(217, 119, 87, 0.18)"
+caret = "#d97757"
+del = "#96948c"
+placeholder = "#78766e"
+alert-note = "#78b9de"
+alert-tip = "#6bc492"
+alert-important = "#b89ee0"
+alert-warning = "#e8b14a"
+alert-caution = "#e57a6c"
+accent-text = "#e88f72"
+accent-soft = "#47322a"
+link-underline = "rgba(250, 249, 245, 0.30)"
+code-ink = "#f0a486"
+code-border = "rgba(222, 220, 209, 0.14)"
+quote-bar = "#4f4e48"
+quote-text = "#c2c0b6"
+strong-ink = "#e89b7f"
+table-header-bg = "#30302e"
+table-head-border = "rgba(222, 220, 209, 0.26)"
+table-row-hover = "rgba(250, 249, 245, 0.05)"
+kbd-bg = "#30302e"
+kbd-border = "#4a4945"
+subtle-ink = "#96948c"
+meta-bg = "#2c2c2a"
+
+[syntax]
+light = "claude-syntax-light.json"
+dark = "claude-syntax-dark.json"
+
+# Typora 2.0 Native Floating Card Layout
+[layout]
+sidebar = "bare"
+editor = "card"
+detail = "card"
+split = "merged"
+
+[chrome]
+sidebar-bg = "transparent"
+surface-radius = "10px"
+surface-inset = "8px"
+surface-gap = "8px"
+fullscreen-sidebar = "keep"
+border = "transparent"
+divider-width = "0.5px"
+tree-selected-radius = "8px"
+
+[chrome.light]
+window-bg = "linear-gradient(160deg, #efede5 0%, #eae7dc 100%)"
+window-glass = "linear-gradient(160deg, rgba(239, 237, 229, 0.78) 0%, rgba(234, 231, 220, 0.74) 100%)"
+page-bg = "#faf9f5"
+detail-bg = "#faf9f5"
+surface-shadow = "0 1px 2px rgba(20, 20, 19, 0.05), 0 8px 24px -6px rgba(20, 20, 19, 0.08)"
+surface-border = "rgba(20, 20, 19, 0.09)"
+text = "#2b2a27"
+text-muted = "#6c6a64"
+text-faint = "#9a978e"
+accent = "#d97757"
+divider = "#dedbd2"
+hover-bg = "rgba(20, 20, 19, 0.045)"
+active-bg = "rgba(20, 20, 19, 0.08)"
+panel-bg = "#faf9f5"
+panel-border = "#d8d4ca"
+tree-fg = "#3d3c38"
+tree-dir-fg = "#5f5e5a"
+tree-icon = "#8c8980"
+tree-selected-bg = "#faf9f5"
+tree-selected-fg = "#b55636"
+tree-selected-shadow = "0 1px 3px rgba(20, 20, 19, 0.08), inset 0 0 0 1px rgba(20, 20, 19, 0.06)"
+
+[chrome.dark]
+window-bg = "linear-gradient(160deg, #1d1d1b 0%, #191917 100%)"
+window-glass = "linear-gradient(160deg, rgba(29, 29, 27, 0.84) 0%, rgba(25, 25, 23, 0.80) 100%)"
+page-bg = "#262624"
+detail-bg = "#262624"
+surface-shadow = "0 1px 3px rgba(0, 0, 0, 0.30), 0 12px 30px -8px rgba(0, 0, 0, 0.42)"
+surface-border = "rgba(250, 249, 245, 0.08)"
+text = "#e3e1d8"
+text-muted = "#9f9d94"
+text-faint = "#706e67"
+accent = "#d97757"
+divider = "#3a3935"
+hover-bg = "rgba(250, 249, 245, 0.055)"
+active-bg = "rgba(250, 249, 245, 0.095)"
+panel-bg = "#2d2d2a"
+panel-border = "#45443f"
+tree-fg = "#d5d3ca"
+tree-dir-fg = "#a8a69d"
+tree-icon = "#828078"
+tree-selected-bg = "#2f2a27"
+tree-selected-fg = "#e88f72"
+tree-selected-shadow = "0 1px 3px rgba(0, 0, 0, 0.28), inset 0 0 0 1px rgba(217, 119, 87, 0.24)"
+
+# Editorial Typography & Elements
+[elements.headings]
+weight = 600
+line-height = 1.32
+letter-spacing = "-0.014em"
+rule-color = "$border"
+
+[elements.h1]
+size = "1.95em"
+line-height = 1.22
+letter-spacing = "-0.024em"
+margin = ["1.15em", "0.5em"]
+
+[elements.h2]
+size = "1.45em"
+line-height = 1.3
+letter-spacing = "-0.016em"
+margin = ["1.45em", "0.42em"]
+
+[elements.h3]
+size = "1.18em"
+line-height = 1.38
+letter-spacing = "-0.008em"
+margin = ["1.15em", "0.32em"]
+
+[elements.h4]
+size = "1.03em"
+line-height = 1.46
+letter-spacing = "0"
+color = "$heading"
+margin = ["0.9em", "0.24em"]
+
+[elements.h5]
+size = "0.94em"
+line-height = 1.48
+letter-spacing = "0"
+color = "$heading"
+margin = ["0.75em", "0.2em"]
+
+[elements.h6]
+size = "0.875em"
+line-height = 1.48
+letter-spacing = "0.01em"
+color = "$muted"
+margin = ["0.75em", "0.2em"]
+
+[elements.strong]
+color = "$strong-ink"
+weight = 700
+
+[elements.link]
+underline = "always"
+
+[elements.blockquote]
+style = "bar"
+bar-width = "3px"
+bar-color = "$quote-bar"
+color = "$quote-text"
+italic = false
+indent = "1.25rem"
+
+[elements.code-block]
+style = "card"
+radius = "8px"
+font-size = "0.875em"
+
+[elements.inline-code]
+color = "$code-ink"
+border = "$code-border"
+radius = "5px"
+
+[elements.table]
+style = "lines"
+header-bg = "$table-header-bg"
+
+[elements.hr]
+thickness = "1px"
+
+[elements.list]
+marker-color = "$muted"
+
+# Native Settings -> View Variants
+[variants.canvas]
+label = "Workspace"
+default = "card"
+
+[variants.canvas.choices.card]
+label = "Editorial Card"
+
+[variants.canvas.choices.docked]
+label = "Classic Docked"
+
+[variants.canvas.choices.docked.layout]
+sidebar = "docked"
+editor = "docked"
+detail = "docked"
+split = "merged"
+
+[variants.canvas.choices.docked.chrome]
+surface-radius = "0"
+surface-inset = "0"
+surface-gap = "0"
+surface-shadow = "none"
+tree-selected-radius = "6px"
+
+[variants.canvas.choices.docked.chrome.light]
+sidebar-bg = "#f3f1ea"
+detail-bg = "#f3f1ea"
+border = "#dedbd2"
+divider = "#dedbd2"
+tree-selected-bg = "#f2ddd5"
+tree-selected-fg = "#b55636"
+tree-selected-shadow = "none"
+
+[variants.canvas.choices.docked.chrome.dark]
+sidebar-bg = "#222220"
+detail-bg = "#222220"
+border = "#3e3d39"
+divider = "#3e3d39"
+tree-selected-bg = "#47322a"
+tree-selected-fg = "#e88f72"
+tree-selected-shadow = "none"
+
+[variants.tone]
+label = "Emphasis"
+default = "terracotta"
+
+[variants.tone.choices.terracotta]
+label = "Terracotta"
+swatch = "linear-gradient(135deg, #faf9f5 45%, #d97757 100%)"
+
+[variants.tone.choices.ink]
+label = "Literary Ink"
+swatch = "linear-gradient(135deg, #faf9f5 45%, #262624 100%)"
+
+[variants.tone.choices.ink.vars.dark]
+strong-ink = "#faf9f5"
+
+[variants.tone.choices.ink.vars.light]
+strong-ink = "#141413"
